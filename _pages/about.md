@@ -14,6 +14,10 @@ My dissertation focuses on transferring knowledge across language boundaries to 
 Bug Counts: PHP (100+), Python (10), Ruby (8), NASA CryptoLib (2)
 
 ## Research
+***Phreebird: Automated Exploitability Analysis for PHP Use-Afer-Free Vulnerabilities***  
+**Daniel Chong**, Junjie Zhang, Zhiqiang Lin, Seonghun Son, Debopriya Dipta
+Under Submission  
+[Paper](/files/phreebird.pdf)
 
 ***TaxoShop: Taxonomy-Guided Variant Analysis Across Programming Languages***  
 **Daniel Chong**, Paschal Amusuo, Junjie Zhang, Zhiqiang Lin  
