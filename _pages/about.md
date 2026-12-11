@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a fifth-year Computer Science and Engineering PhD candidate at Wright State University, advised by Professor Junjie Zhang. 
+I am a fifth-year Computer Science and Engineering PhD candidate at Wright State University. 
 
 My dissertation focuses on transferring knowledge across language boundaries to find vulnerabilities in interpreters. Broadly, I am interested in systems security, binary analysis, and programming language design.
 
