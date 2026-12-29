@@ -15,7 +15,6 @@ Bug Counts: PHP (100+), Python (10+), Ruby (10+), NASA CryptoLib (2), Valgrind (
 
 ## Research
 ***Phreebird: Automated Exploitability Analysis for PHP Use-After-Free Vulnerabilities***  
-**Daniel Chong**, Junjie Zhang, Zhiqiang Lin, Seonghun Son, Debopriya Dipta 
 **Daniel Chong**, Junjie Zhang, Zhiqiang Lin, Seonghun Son, Debopriya Dipta  
 Under Submission  
 [Paper](/files/phreebird.pdf)
